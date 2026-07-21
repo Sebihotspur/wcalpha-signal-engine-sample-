@@ -1,12 +1,20 @@
 # WCALPHA — signal engine sample
 
-Four excerpted files from WCALPHA, a forecasting system I built solo for the
-2026 World Cup that priced every team's championship odds against Polymarket
-in real time, using signals extracted from official FIFA match reports on top
-of a pre-tournament Monte Carlo simulation.
+Four excerpted files from WCALPHA, a forecasting system for the 2026 World Cup
+that priced every team's championship odds against Polymarket in real time,
+using signals extracted from official FIFA match reports on top of a
+pre-tournament Monte Carlo simulation.
+
+I'm not a software engineer by background — I designed this (what to model,
+how to validate it, when to trust or override it) and built it by directing
+Claude (Anthropic's AI) as a coding collaborator through the full pipeline.
+The code below is what that collaboration produced; the design decisions
+behind it — why the calibration ledger can't backtest already-played matches,
+why two signal types are deliberately left unscored, why the scoring engine
+attaches a confidence tier to every input — were mine.
 
 This is not the full private repo — it's a hand-picked sample of the parts of
-the pipeline that are most representative of the actual engineering: the
+the pipeline that are most representative of the actual thinking: the
 player-scoring math, the recursive bracket simulation, and the validation
 methodology that checked whether any of it actually worked. No proprietary
 data, market positions, or third-party information is included.
